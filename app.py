@@ -3,7 +3,7 @@ from main import build_workflow
 
 st.set_page_config(page_title="Agentic GTM Strategist", layout="wide")
 
-st.title(" Agentic GTM Strategist")
+st.title("Vadid Ovilgy - Agentic GTM Strategist")
 
 with st.sidebar:
     st.header("1. Strategy Settings")
