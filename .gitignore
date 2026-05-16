@@ -1,0 +1,19 @@
+# Security (CRITICAL)
+.env
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# IDE & Local Storage
+.vscode/
+.devcontainer/
+qdrant_storage/

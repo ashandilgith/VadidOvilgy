@@ -1,0 +1,10 @@
+langgraph
+langchain-openai
+langchain-community
+langchain-qdrant
+qdrant-client
+duckduckgo-search
+python-dotenv
+pydantic
+streamlit
+pypdf
